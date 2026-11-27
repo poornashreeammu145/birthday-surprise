@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday drlng ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="welcome">
+        <h1>For Mine ❤️</h1>
+        <p>A little surprise made with love...</p>
+
+        <input type="password" id="password"
+               placeholder="Enter your secret password">
+
+        <button onclick="unlock()">Open Your Surprise ❤️</button>
+
+        <p id="message"></p>
+    </div>
+
+    <div id="surprise" style="display:none;">
+        <h1>HAPPY BIRTHDAY BOSS! 🎂</h1>
+        <p>My favourite footballer and my favourite person. ⚽❤️</p>
+        <h2>Today is all about YOU!</h2>
+        <!-- FOOTBALL BIRTHDAY CAKE -->
+<section class="cake-section" id="cakeSection">
+
+    <h2>One Wish, to be with u ever . ❤️</h2>
+    <p> my boy, cristiano Madhan! ⚽</p>
+
+    <div class="cake-photo">
+        <img src="images/birthday-cake.jpg.png.jpg"
+         alt="Birthday cake for Madhan">
+</div>
+
+    <h3 id="cakeMessage">Make a wish, birthday boy! ✨</h3>
+
+    <button id="blowButton" onclick="blowCandles()">
+        Blow the Candles 🎂
+    </button>
+
+    <p id="wishMessage" class="wish-message">
+        May success follow you in every step...may u always shine brighter than yesterday , my love! ❤️
+    </p>
+
+    <div id="confettiBox"></div>
+
+</section>
+<!-- OUR LITTLE LOVE STORY -->
+<section class="memory-section">
+
+    <p class="memory-label">A LITTLE PIECE OF MY HEART</p>
+
+    <h2>Our Little Love Story ♾️</h2>
+
+    <p id="memoryWords" class="memory-words">
+        Some people become your favourite part of life...
+    </p>
+
+    <div class="memory-photo-box">
+        <img id="memoryPhoto" src="" alt="Madhan's special memory">
+    </div>
+
+    <button id="memoryButton" onclick="revealMemory()">
+        Discover Something ❤️
+    </button>
+
+    <p class="memory-footer">
+        My favourite view will always be you. ❤️
+    </p>
+
+</section>
+<!-- SECRET LOVE LETTER -->
+<div id="loveLetter" class="love-letter">
+
+    <div class="letter-content">
+
+        <p class="letter-label">A LETTER FROM MY HEART</p>
+
+        <h1>To My Favourite Person ❤️</h1>
+
+        <div class="letter-line"></div>
+
+        <p id="typedLetter" class="typed-letter"></p>
+
+        <p class="letter-signature">
+            Forever yours, ♾️❤️
+        </p>
+
+        <button onclick="closeLoveLetter()">
+            Keep this in your heart ❤️
+        </button>
+
+    </div>
+.
+        <div class="music-section">
+    <h2>🎵love u babe</h2>
+    <p>Every moment feels special with uu ❤️</p>
+
+    <audio id="birthdaySong" loop>
+        <source src="./music/song.mp3.mp3"
+    type="audio/mpeg">
+    </audio>
+
+    <p class="music-note">Made with love, just for you ♾️</p>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
